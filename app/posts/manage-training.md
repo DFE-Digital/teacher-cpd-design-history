@@ -1,8 +1,12 @@
 ---
 layout: collection
-date: 2000-01-01
+date: 2026-12-09
 title: Manage training for early career teachers
-description: Setup, manage and run training for early career teachers (ECTs)
+description: |
+  Setup, manage and run training for early career teachers (ECTs)
+  <p class="govuk-body">
+    <strong class="govuk-tag govuk-tag--purple">Archived</strong>
+  </p>
 paginationHeading: Posts
 pagination:
   data: collections.manage-training

@@ -1,8 +1,12 @@
 ---
 layout: collection
-date: 2000-01-04
+date: 2026-12-09
 title: Support services
-description: Enables DfE admin and finance users to support ECF and NPQ services
+description: |
+  Enables DfE admin and finance users to support ECF and NPQ services
+  <p class="govuk-body">
+    <strong class="govuk-tag govuk-tag--purple">Archived</strong>
+  </p>
 paginationHeading: Posts
 pagination:
   data: collections.support-for-cpd
