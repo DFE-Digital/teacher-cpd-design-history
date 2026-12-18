@@ -48,6 +48,6 @@ The API response stays where it was, because developers still use it, including 
 
 The first version had a status tag next to each explanation, such as "Not eligible". We removed it after review. The sentence already said everything, and in the previous service, tags were often misread and did not match from page to page. One clear sentence worked better than a tag and a sentence.
 
-We also removed a "Transfer mentor" link. In this service, a transfer is not a separate action: a mentor who moves school is registered again at the new school. Links may come back as part of the early career framework (ECF) contract closure work.
+We also removed a "Transfer mentor" link. In this service, a transfer is not a separate action: a mentor who moves school is registered again at the new school. The link may come back as part of the early career framework (ECF) contract closure work.
 
 This change is now live in the admin console.
