@@ -26,7 +26,7 @@ Before designing anything, we checked with the team what each reason meant. Ther
 
 All early roll-out mentors have the same end date, 19 April 2021, set when their records were imported. We confirmed this is when early roll-out ended, so it's safe to show.
 
-We had also designed for a mentor with no end date and no reason, but dropped it because this cannot happen: completing always sets an end date.
+We had also designed for a mentor with no end date and no reason, but dropped it because it cannot happen: completing always sets an end date.
 
 We also found a case the fields do not describe: a mentor who has never been eligible. This happens when every early career teacher (ECT) they have been assigned is on school-led training, because funding only starts with a provider-led ECT.
 
