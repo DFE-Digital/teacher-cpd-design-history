@@ -36,7 +36,6 @@ This made it difficult for providers to determine which contact details to use a
 Providers also needed to understand whether a mentor could receive full training or simply have access to materials and support.
 
 For example, a mentor might be training with one lead provider while supporting an ECT whose training was delivered by another.
-se
 
 The API did not make these distinctions sufficiently explicit.
 
